@@ -1,100 +1,76 @@
-# 🧪 Lead Management Task (Frontend / Backend / Full Stack)
+# 🧪 Lead Management Module (Frontend Only)
 
-Thank you for showing interest in our Full Stack Developer role!
+This project is a **Lead Management Module** built with **React and Tailwind CSS**.  
+It allows users to **add, search, filter, and manage leads** efficiently through a clean and responsive UI.  
 
-This is a practical evaluation task designed to help us understand your skills and thinking approach. You can choose to complete:
+The focus of this implementation is on the **Frontend only**.  
+It demonstrates component-driven architecture, form handling with validations, responsive design, and basic data management features such as sorting and filtering.
 
-👉 **Frontend only**  
-👉 **Backend only**  
-👉 **Or Full Stack** — based on your strengths.
+------------------------------------------------------------------------
 
----
+## 🚀 Features Implemented
 
-## 🎯 Task Overview
+-   **Lead Capture Form**
+    -   Fields: Name, Email, Phone, Status, Qualification, Interest
+        Field, Source, Assigned To
+    -   Validations (e.g., required fields, email format, phone number)
+-   **Lead List Table**
+    -   Displays all submitted leads with columns like Name, Contact,
+        Status, Qualification, Interest, Source, Assigned To, and Last
+        Updated
+    -   Sorting support on all columns
+-   **Search & Filter**
+    -   Search leads by name or contact
+    -   Advanced filters with AND/OR matching
+-   **Add Lead Modal**
+    -   Popup form to add new leads
+-   **Responsive Design**
+    -   Fully responsive using Tailwind CSS
+-   **Component Structure**
+    -   Clear separation of components (Form, Modal, Table, Filters)
 
-Build a simple **Lead Management Module** with the following core features:
+------------------------------------------------------------------------
 
-### Frontend (React + Tailwind provided)
-- Lead Capture Form with validations
-- Lead List displaying submitted data
-- Clear component structure
-- Basic responsive design
+## 📂 Folder Structure
 
-### Backend (Optional if not applying for frontend only)
-- Express.js or similar backend
-- Routes for adding and retrieving leads
-- MongoDB (or a mock JSON DB if needed)
-- Proper schema validation
+    src/
+     ├── components/
+     │    ├── AddLeadModal.jsx
+     │    ├── LeadsFilter.jsx
+     │    └── ...
+     ├── pages/
+     │    └── LeadsPage.jsx
+     ├── App.jsx
 
----
 
-## 📦 Starter Code
+------------------------------------------------------------------------
 
-This repo includes a basic React + Tailwind setup. You are free to expand the folder structure as needed.
+## 🛠 Tech Stack
 
-### 📁 Suggested Folder Structure (for full stack)
-```
-src/             → Frontend code
-server/          → Backend code
-  ├── models/
-  ├── routes/
-  ├── controllers/
-  └── config/
-```
+-   React (with Hooks)
+-   Tailwind CSS
+-   Lucide React (icons)
 
----
+------------------------------------------------------------------------
 
-## ✅ Instructions
+## ⚡ How to Run Locally
 
-- Write clean and original code — **no Copilot, templates, or AI-generated code.**
-- Add your own UI/UX improvements or logic enhancements.
-- If something is unclear, **mention it in this README** or as a comment in the code.
-- Stick to functionality, not perfection — we want to see *your approach*.
+1.  Clone this repo
 
----
+    ``` bash
+    git clone <repo-url>
+    cd lead-task
+    ```
 
-## 🛠 Sample API Spec
+2.  Install dependencies
 
-If you're doing the backend:
-```
-POST   /api/leads       → Add a new lead
-        Body: { name, email, phone }
+    ``` bash
+    npm install
+    ```
 
-GET    /api/leads       → Get list of leads
-```
+3.  Run the development server
 
----
+    ``` bash
+    npm run dev
+    ```
 
-## ⏱ Time Guideline
-
-We expect this to take **2–4 hours** depending on the scope (frontend/backend/full stack).
-
----
-
-## 📤 What to Submit
-
-- GitHub repo link (or ZIP)
-- Mention clearly if you did **frontend**, **backend**, or **full stack**
-- (Optional) 1–2 screenshots or a short Loom video to explain your work
-
----
-
-## ⚠️ Edge Case Reminders
-
-- Validate required fields (e.g., email, phone)
-- Handle API/network errors gracefully
-- Ensure mobile responsiveness
-
----
-
-## 💡 Bonus (Optional)
-
-Go the extra mile by adding:
-- Edit/Delete functionality for leads
-- Search or pagination
-- Toast notifications for actions
-- Hosting (Vercel/Render/Netlify)
-
----
-
-We look forward to seeing your creativity and coding style! 🚀
